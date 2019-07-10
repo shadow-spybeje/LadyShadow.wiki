@@ -1,5 +1,3 @@
-# Shadow RPG Commands
-
 ### _"{prefix}srpg \<cmd>"_
 -- _cmd usage  \<required> [optional]_
 
