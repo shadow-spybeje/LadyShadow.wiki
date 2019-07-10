@@ -1,5 +1,3 @@
-# Classes
-
 ### Hunter
 * HP : 360, DEF : 45, ATK : 30
 ### Mage
