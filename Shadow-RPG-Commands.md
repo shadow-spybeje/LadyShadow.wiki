@@ -1,6 +1,6 @@
-# Shadow RPG
+# Shadow RPG Commands
 
-### Commands _"{prefix}srpg \<cmd>"_
+### _"{prefix}srpg \<cmd>"_
 -- _cmd usage  \<required> [optional]_
 
 * Help - The RPG Help List.
